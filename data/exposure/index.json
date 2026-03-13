@@ -1,0 +1,652 @@
+{
+  "bucketSize": 2000,
+  "buckets": {
+    "0": {
+      "file": "bucket_000.json",
+      "rows": 19613,
+      "bytes": 2030830
+    },
+    "1": {
+      "file": "bucket_001.json",
+      "rows": 7993,
+      "bytes": 823696
+    },
+    "2": {
+      "file": "bucket_002.json",
+      "rows": 12215,
+      "bytes": 1269608
+    },
+    "3": {
+      "file": "bucket_003.json",
+      "rows": 7847,
+      "bytes": 815345
+    },
+    "4": {
+      "file": "bucket_004.json",
+      "rows": 4848,
+      "bytes": 499881
+    },
+    "5": {
+      "file": "bucket_005.json",
+      "rows": 7512,
+      "bytes": 785353
+    },
+    "6": {
+      "file": "bucket_006.json",
+      "rows": 7243,
+      "bytes": 755515
+    },
+    "7": {
+      "file": "bucket_007.json",
+      "rows": 4627,
+      "bytes": 479861
+    },
+    "8": {
+      "file": "bucket_008.json",
+      "rows": 4085,
+      "bytes": 423511
+    },
+    "9": {
+      "file": "bucket_009.json",
+      "rows": 12013,
+      "bytes": 1195564
+    },
+    "10": {
+      "file": "bucket_010.json",
+      "rows": 16524,
+      "bytes": 1651598
+    },
+    "11": {
+      "file": "bucket_011.json",
+      "rows": 11533,
+      "bytes": 1179449
+    },
+    "12": {
+      "file": "bucket_012.json",
+      "rows": 5866,
+      "bytes": 606003
+    },
+    "13": {
+      "file": "bucket_013.json",
+      "rows": 2269,
+      "bytes": 227364
+    },
+    "14": {
+      "file": "bucket_014.json",
+      "rows": 4440,
+      "bytes": 457144
+    },
+    "15": {
+      "file": "bucket_015.json",
+      "rows": 11448,
+      "bytes": 1190856
+    },
+    "16": {
+      "file": "bucket_016.json",
+      "rows": 19607,
+      "bytes": 2050276
+    },
+    "17": {
+      "file": "bucket_017.json",
+      "rows": 22356,
+      "bytes": 2344309
+    },
+    "18": {
+      "file": "bucket_018.json",
+      "rows": 24115,
+      "bytes": 2537426
+    },
+    "19": {
+      "file": "bucket_019.json",
+      "rows": 21862,
+      "bytes": 2295878
+    },
+    "20": {
+      "file": "bucket_020.json",
+      "rows": 14863,
+      "bytes": 1557123
+    },
+    "21": {
+      "file": "bucket_021.json",
+      "rows": 13479,
+      "bytes": 1398539
+    },
+    "22": {
+      "file": "bucket_022.json",
+      "rows": 14022,
+      "bytes": 1436882
+    },
+    "23": {
+      "file": "bucket_023.json",
+      "rows": 17342,
+      "bytes": 1734906
+    },
+    "24": {
+      "file": "bucket_024.json",
+      "rows": 20331,
+      "bytes": 2037547
+    },
+    "25": {
+      "file": "bucket_025.json",
+      "rows": 21526,
+      "bytes": 2197593
+    },
+    "26": {
+      "file": "bucket_026.json",
+      "rows": 34129,
+      "bytes": 3524334
+    },
+    "27": {
+      "file": "bucket_027.json",
+      "rows": 36406,
+      "bytes": 3731817
+    },
+    "28": {
+      "file": "bucket_028.json",
+      "rows": 36398,
+      "bytes": 3726694
+    },
+    "29": {
+      "file": "bucket_029.json",
+      "rows": 41275,
+      "bytes": 4235552
+    },
+    "30": {
+      "file": "bucket_030.json",
+      "rows": 44430,
+      "bytes": 4581193
+    },
+    "31": {
+      "file": "bucket_031.json",
+      "rows": 41002,
+      "bytes": 4241288
+    },
+    "32": {
+      "file": "bucket_032.json",
+      "rows": 39960,
+      "bytes": 4135459
+    },
+    "33": {
+      "file": "bucket_033.json",
+      "rows": 41695,
+      "bytes": 4327841
+    },
+    "34": {
+      "file": "bucket_034.json",
+      "rows": 37373,
+      "bytes": 3891216
+    },
+    "35": {
+      "file": "bucket_035.json",
+      "rows": 32799,
+      "bytes": 3409752
+    },
+    "36": {
+      "file": "bucket_036.json",
+      "rows": 20008,
+      "bytes": 2075605
+    },
+    "37": {
+      "file": "bucket_037.json",
+      "rows": 10887,
+      "bytes": 1125656
+    },
+    "38": {
+      "file": "bucket_038.json",
+      "rows": 9204,
+      "bytes": 952029
+    },
+    "39": {
+      "file": "bucket_039.json",
+      "rows": 10723,
+      "bytes": 1112974
+    },
+    "40": {
+      "file": "bucket_040.json",
+      "rows": 9543,
+      "bytes": 993711
+    },
+    "41": {
+      "file": "bucket_041.json",
+      "rows": 12122,
+      "bytes": 1270860
+    },
+    "42": {
+      "file": "bucket_042.json",
+      "rows": 16531,
+      "bytes": 1742737
+    },
+    "43": {
+      "file": "bucket_043.json",
+      "rows": 11795,
+      "bytes": 1243825
+    },
+    "44": {
+      "file": "bucket_044.json",
+      "rows": 8225,
+      "bytes": 864195
+    },
+    "45": {
+      "file": "bucket_045.json",
+      "rows": 6665,
+      "bytes": 692041
+    },
+    "46": {
+      "file": "bucket_046.json",
+      "rows": 5413,
+      "bytes": 563864
+    },
+    "47": {
+      "file": "bucket_047.json",
+      "rows": 11151,
+      "bytes": 1159169
+    },
+    "48": {
+      "file": "bucket_048.json",
+      "rows": 9247,
+      "bytes": 957122
+    },
+    "49": {
+      "file": "bucket_049.json",
+      "rows": 5698,
+      "bytes": 591076
+    },
+    "50": {
+      "file": "bucket_050.json",
+      "rows": 8502,
+      "bytes": 895933
+    },
+    "51": {
+      "file": "bucket_051.json",
+      "rows": 5657,
+      "bytes": 595018
+    },
+    "52": {
+      "file": "bucket_052.json",
+      "rows": 5432,
+      "bytes": 564969
+    },
+    "53": {
+      "file": "bucket_053.json",
+      "rows": 2153,
+      "bytes": 222010
+    },
+    "54": {
+      "file": "bucket_054.json",
+      "rows": 4641,
+      "bytes": 484124
+    },
+    "55": {
+      "file": "bucket_055.json",
+      "rows": 4884,
+      "bytes": 511379
+    },
+    "56": {
+      "file": "bucket_056.json",
+      "rows": 5845,
+      "bytes": 615061
+    },
+    "57": {
+      "file": "bucket_057.json",
+      "rows": 7620,
+      "bytes": 800839
+    },
+    "58": {
+      "file": "bucket_058.json",
+      "rows": 8455,
+      "bytes": 884386
+    },
+    "59": {
+      "file": "bucket_059.json",
+      "rows": 9060,
+      "bytes": 943826
+    },
+    "60": {
+      "file": "bucket_060.json",
+      "rows": 11783,
+      "bytes": 1211555
+    },
+    "61": {
+      "file": "bucket_061.json",
+      "rows": 11797,
+      "bytes": 1182747
+    },
+    "62": {
+      "file": "bucket_062.json",
+      "rows": 22054,
+      "bytes": 2252669
+    },
+    "63": {
+      "file": "bucket_063.json",
+      "rows": 25497,
+      "bytes": 2629943
+    },
+    "64": {
+      "file": "bucket_064.json",
+      "rows": 14223,
+      "bytes": 1483238
+    },
+    "65": {
+      "file": "bucket_065.json",
+      "rows": 15816,
+      "bytes": 1656722
+    },
+    "66": {
+      "file": "bucket_066.json",
+      "rows": 15872,
+      "bytes": 1661623
+    },
+    "67": {
+      "file": "bucket_067.json",
+      "rows": 20312,
+      "bytes": 2102095
+    },
+    "68": {
+      "file": "bucket_068.json",
+      "rows": 22762,
+      "bytes": 2392584
+    },
+    "69": {
+      "file": "bucket_069.json",
+      "rows": 20701,
+      "bytes": 2160936
+    },
+    "70": {
+      "file": "bucket_070.json",
+      "rows": 16095,
+      "bytes": 1667947
+    },
+    "71": {
+      "file": "bucket_071.json",
+      "rows": 15895,
+      "bytes": 1657664
+    },
+    "72": {
+      "file": "bucket_072.json",
+      "rows": 9858,
+      "bytes": 1038324
+    },
+    "73": {
+      "file": "bucket_073.json",
+      "rows": 11874,
+      "bytes": 1243281
+    },
+    "74": {
+      "file": "bucket_074.json",
+      "rows": 8075,
+      "bytes": 840433
+    },
+    "75": {
+      "file": "bucket_075.json",
+      "rows": 18560,
+      "bytes": 1869900
+    },
+    "76": {
+      "file": "bucket_076.json",
+      "rows": 19645,
+      "bytes": 1955463
+    },
+    "77": {
+      "file": "bucket_077.json",
+      "rows": 13993,
+      "bytes": 1464355
+    },
+    "78": {
+      "file": "bucket_078.json",
+      "rows": 5604,
+      "bytes": 589290
+    },
+    "79": {
+      "file": "bucket_079.json",
+      "rows": 17681,
+      "bytes": 1873929
+    },
+    "80": {
+      "file": "bucket_080.json",
+      "rows": 21175,
+      "bytes": 2215124
+    },
+    "81": {
+      "file": "bucket_081.json",
+      "rows": 42335,
+      "bytes": 4452307
+    },
+    "82": {
+      "file": "bucket_082.json",
+      "rows": 39576,
+      "bytes": 4136184
+    },
+    "83": {
+      "file": "bucket_083.json",
+      "rows": 20029,
+      "bytes": 2094362
+    },
+    "84": {
+      "file": "bucket_084.json",
+      "rows": 17665,
+      "bytes": 1865944
+    },
+    "85": {
+      "file": "bucket_085.json",
+      "rows": 27828,
+      "bytes": 2942048
+    },
+    "86": {
+      "file": "bucket_086.json",
+      "rows": 3779,
+      "bytes": 401130
+    },
+    "87": {
+      "file": "bucket_087.json",
+      "rows": 488,
+      "bytes": 51693
+    },
+    "88": {
+      "file": "bucket_088.json",
+      "rows": 769,
+      "bytes": 81093
+    },
+    "89": {
+      "file": "bucket_089.json",
+      "rows": 135,
+      "bytes": 12078
+    },
+    "90": {
+      "file": "bucket_090.json",
+      "rows": 666,
+      "bytes": 58806
+    },
+    "91": {
+      "file": "bucket_091.json",
+      "rows": 160,
+      "bytes": 14278
+    },
+    "92": {
+      "file": "bucket_092.json",
+      "rows": 224,
+      "bytes": 19910
+    },
+    "96": {
+      "file": "bucket_096.json",
+      "rows": 43,
+      "bytes": 4763
+    },
+    "97": {
+      "file": "bucket_097.json",
+      "rows": 114,
+      "bytes": 12387
+    },
+    "98": {
+      "file": "bucket_098.json",
+      "rows": 627,
+      "bytes": 65599
+    },
+    "99": {
+      "file": "bucket_099.json",
+      "rows": 684,
+      "bytes": 71859
+    },
+    "100": {
+      "file": "bucket_100.json",
+      "rows": 511,
+      "bytes": 54066
+    },
+    "101": {
+      "file": "bucket_101.json",
+      "rows": 1547,
+      "bytes": 163873
+    },
+    "102": {
+      "file": "bucket_102.json",
+      "rows": 1890,
+      "bytes": 200137
+    },
+    "103": {
+      "file": "bucket_103.json",
+      "rows": 1742,
+      "bytes": 184309
+    },
+    "104": {
+      "file": "bucket_104.json",
+      "rows": 1729,
+      "bytes": 182183
+    },
+    "105": {
+      "file": "bucket_105.json",
+      "rows": 853,
+      "bytes": 90114
+    },
+    "106": {
+      "file": "bucket_106.json",
+      "rows": 471,
+      "bytes": 50046
+    },
+    "107": {
+      "file": "bucket_107.json",
+      "rows": 599,
+      "bytes": 63512
+    },
+    "108": {
+      "file": "bucket_108.json",
+      "rows": 511,
+      "bytes": 53176
+    },
+    "109": {
+      "file": "bucket_109.json",
+      "rows": 1056,
+      "bytes": 109379
+    },
+    "110": {
+      "file": "bucket_110.json",
+      "rows": 822,
+      "bytes": 83502
+    },
+    "111": {
+      "file": "bucket_111.json",
+      "rows": 641,
+      "bytes": 66364
+    },
+    "112": {
+      "file": "bucket_112.json",
+      "rows": 1299,
+      "bytes": 135563
+    },
+    "113": {
+      "file": "bucket_113.json",
+      "rows": 2411,
+      "bytes": 252432
+    },
+    "114": {
+      "file": "bucket_114.json",
+      "rows": 3113,
+      "bytes": 326950
+    },
+    "115": {
+      "file": "bucket_115.json",
+      "rows": 2033,
+      "bytes": 213408
+    },
+    "116": {
+      "file": "bucket_116.json",
+      "rows": 3389,
+      "bytes": 351643
+    },
+    "117": {
+      "file": "bucket_117.json",
+      "rows": 2865,
+      "bytes": 298972
+    },
+    "118": {
+      "file": "bucket_118.json",
+      "rows": 2303,
+      "bytes": 240559
+    },
+    "119": {
+      "file": "bucket_119.json",
+      "rows": 2069,
+      "bytes": 217946
+    },
+    "120": {
+      "file": "bucket_120.json",
+      "rows": 1895,
+      "bytes": 199540
+    },
+    "121": {
+      "file": "bucket_121.json",
+      "rows": 1437,
+      "bytes": 150320
+    },
+    "122": {
+      "file": "bucket_122.json",
+      "rows": 422,
+      "bytes": 43883
+    },
+    "123": {
+      "file": "bucket_123.json",
+      "rows": 59,
+      "bytes": 6201
+    },
+    "124": {
+      "file": "bucket_124.json",
+      "rows": 18,
+      "bytes": 1969
+    },
+    "128": {
+      "file": "bucket_128.json",
+      "rows": 122,
+      "bytes": 13294
+    },
+    "129": {
+      "file": "bucket_129.json",
+      "rows": 89,
+      "bytes": 9468
+    },
+    "131": {
+      "file": "bucket_131.json",
+      "rows": 159,
+      "bytes": 15860
+    }
+  },
+  "totalRows": 1454956,
+  "cols": [
+    "Mission",
+    "Day",
+    "PointID",
+    "E4_total_30",
+    "poof",
+    "hits05km",
+    "hits1km",
+    "hits2km",
+    "hits5km",
+    "TZero_30day",
+    "CTZ",
+    "Source",
+    "Incident",
+    "Method",
+    "UTMGrid",
+    "Agent",
+    "Gallons",
+    "FWAC",
+    "Type"
+  ]
+}
